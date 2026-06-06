@@ -20,12 +20,17 @@ class MyServer(BaseHTTPRequestHandler):
             content = self.read_file('assets/styles/main.css')
             self.wfile.write(bytes(content, 'utf-8'))
 
-        if self.path == '/':
+        elif self.path == '/':
             self.send_response(200)
             self.send_header("Content-type", "text/html")
             self.end_headers()
             content = self.read_file('templates/index.html')
             self.wfile.write(bytes(content, "utf-8"))
+
+        else:
+            self.send_response(404)
+            self.end_headers()
+            self.wfile.write(bytes("Page not found", 'utf-8'))
 
     @staticmethod
     def read_file(file_name: str):
