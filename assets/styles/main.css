@@ -1,0 +1,268 @@
+body {
+    display: flex;
+    height: 100dvh;
+    margin: 0px;
+    padding: 0px;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    padding: 0;
+}
+
+header {
+    border-bottom-style: solid;
+    border-bottom-width: 1px;
+    border-bottom-color: brown;
+    line-height: 20px;
+    height: 60px;
+    align-items: center;
+    display: flex;
+    padding-left: 10px;
+}
+
+footer {
+    margin-top: auto;
+    margin-bottom: 0px;
+    transition: .5s;
+}
+
+button:hover {
+    cursor:pointer;
+}
+
+.side_panel_left {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    background-color: #0a0e14;
+    height: 100%;
+    width: 300px;
+    color: aliceblue;
+}
+
+.header_text {
+    margin-left: 10px;
+}
+
+.main_win {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 255, 255);
+    height: 100%;
+    width: calc(100% - 300px);
+    overflow-y: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.blocks_win {
+    height: 800px;
+    width: 1200px;
+    background-color: aliceblue;
+}
+
+.list_items {
+    height: auto;
+}
+
+.list_block {
+    padding-left: 35px;
+    transition: .1s;
+}
+
+.list_block:hover {
+    background-color: #00ffff40;
+    transition: .1s;
+}
+
+
+.side_panel_list_el {
+    height: 50px;
+    font-size: 20px;
+    align-content: center;    
+}
+
+
+
+.circle {
+    background-color: aliceblue;
+    border-radius: 40%;
+    height: 20px;
+    width: 20px;
+}
+
+.transparent_block {
+    position: sticky;
+    background-color: #0a0e14;
+    margin-bottom: 0px;
+    height: 0px;
+    transition: .2s;
+    color: #0a0e1420;
+}
+
+footer:hover .transparent_block {
+    height: 80px;
+    background-color: #151c27;
+    color: #ebebeb;
+    transition: .3s;
+}
+
+.user_block {
+    display: flex;
+    height: 50%;
+    align-items: center;
+    flex-direction: row;
+    padding-left: 10px;
+    font-size: 20px;
+    transition: .05s;
+}
+
+.user_block:hover{
+    background-color: #00ffff40;
+    transition: .1s;
+}
+
+.user_block a {
+    margin-left: 10px;
+    align-content: center;
+    height: 100%;
+    width: 100%;
+}
+
+.user_block .circle {
+    height: 0px;
+    width: 10px;
+}
+
+footer:hover .circle {
+    height: 10px;
+}
+
+footer:hover {
+    background-color: #151c27;
+    transition: .1s;
+}
+
+
+.footer_user {
+    display: flex;
+    flex-direction: row;
+    font-size: 20px;
+    margin-left: 10px;
+    margin-bottom: 5px;
+    align-items: center;
+}
+
+.footer_user h3 {
+    margin-left: 10px;
+    cursor:default;
+}
+
+.user_img {
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background: #ffffff;
+}
+
+.main_win_content {
+    width: 1000px;
+    height: 600px;
+}
+
+.content {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    width: 100%;
+    
+}
+.content form {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 30px;
+    border: solid;
+    border-width: 1px;
+    border-radius: 10px;
+    border-color: #00000040;
+}
+
+.description {
+    flex: 1;
+}
+
+.input_block {
+    display: flex;
+    flex-direction: column;
+}
+
+.input_block input {
+    border: solid;
+    border-width: 1px;
+    border-color: #00000080;
+    height: 25px;
+    width: 300px;
+    border-radius: 5px;
+}
+
+.input_block .email_input {
+    width: 280px;
+    border-bottom-left-radius: 0;
+    border: 0;
+    border-top-left-radius: 0;
+}
+
+.email_block {
+    width: 300px;
+    display: flex;
+    align-items: center;
+    background: #d1d1d1;
+    border: solid;
+    border-width: 1px;
+    border-color: #00000080;
+    border-radius: 5px;
+}
+
+.email_symbol {
+    width: 20px;
+}
+
+.send_btn {
+    color: #ffffff;
+    width: 100px;
+    height: 30px;
+    background: #4d88e0;
+    border: 0;
+    border-radius: 5px;
+    transition: .1s;
+}
+
+.main_win_content h1 {
+    font-size: 48px;
+    justify-self: center;
+}
+
+.text_area {
+    border-radius: 5px;
+    height: 50px;
+    max-width: 300px;
+    min-width: 300px;
+    max-height: 250px;
+    min-height: 50px;
+}
+
+.send_btn:hover {
+    background: #8fb9f8;
+    transition: .1s;
+}
